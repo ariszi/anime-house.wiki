@@ -4,4 +4,4 @@ This is a pet project that will be evolved through time and patience. Please fee
 Below you can find the wiki structure:
 
 Git structure:
-* [Commit structure](https://github.com/ariszi/anime-house.wiki.git)
+* [Commit structure](https://github.com/ariszi/anime-house/wiki/Commit-structure)
